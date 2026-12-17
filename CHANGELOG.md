@@ -28,3 +28,6 @@
 
 ## 2026-12-10
 - 新增 · `buck-topology` · Buck 变换器拓扑与两种开关状态：S 导通（D 截止）电源经 L 向负载供电、u_L = U_in − U_o；S 关断（D 续流）L 经 D 续流、u_L = −U_o；附 CCM 伏秒平衡 U_o = D·U_in
+
+## 2026-12-17
+- 新增 · `boost-topology` · Boost 变换器拓扑与两种开关状态：S 导通（D 截止）电源经 L、S 给电感储能、u_L = U_in，负载由 C 供电；S 关断（D 导通）L 与电源一起经 D 向负载供电、u_L = U_in − U_o；附 CCM 伏秒平衡 U_o = U_in/(1 − D)

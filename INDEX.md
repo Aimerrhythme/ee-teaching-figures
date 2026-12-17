@@ -11,3 +11,4 @@
 | 2026-11-26 | `dc-motor-model` | 直流电机等效电路与转矩关系 | [figures/dc-motor-model/dc-motor-model.svg](figures/dc-motor-model/dc-motor-model.svg) |
 | 2026-12-03 | `three-phase-phasor` | 三相电压相量图（星形相电压与线电压） | [figures/three-phase-phasor/three-phase-phasor.svg](figures/three-phase-phasor/three-phase-phasor.svg) |
 | 2026-12-10 | `buck-topology` | Buck 变换器拓扑与两种开关状态（CCM） | [figures/buck-topology/buck-topology.svg](figures/buck-topology/buck-topology.svg) |
+| 2026-12-17 | `boost-topology` | Boost 变换器拓扑与两种开关状态（CCM） | [figures/boost-topology/boost-topology.svg](figures/boost-topology/boost-topology.svg) |
