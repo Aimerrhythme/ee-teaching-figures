@@ -12,3 +12,4 @@
 | 2026-12-03 | `three-phase-phasor` | 三相电压相量图（星形相电压与线电压） | [figures/three-phase-phasor/three-phase-phasor.svg](figures/three-phase-phasor/three-phase-phasor.svg) |
 | 2026-12-10 | `buck-topology` | Buck 变换器拓扑与两种开关状态（CCM） | [figures/buck-topology/buck-topology.svg](figures/buck-topology/buck-topology.svg) |
 | 2026-12-17 | `boost-topology` | Boost 变换器拓扑与两种开关状态（CCM） | [figures/boost-topology/boost-topology.svg](figures/boost-topology/boost-topology.svg) |
+| 2026-12-24 | `bridge-rectifier` | 单相桥式整流电路与电流路径 | [figures/bridge-rectifier/bridge-rectifier.svg](figures/bridge-rectifier/bridge-rectifier.svg) |

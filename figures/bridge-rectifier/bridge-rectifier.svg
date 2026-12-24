@@ -1,0 +1,201 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" font-family="sans-serif, 'Noto Sans CJK SC', 'Microsoft YaHei'">
+<title>单相桥式整流电流路径</title>
+<rect width="800" height="450" fill="#fff"/>
+<text x="400" y="28" text-anchor="middle" font-size="20" font-weight="bold" fill="#222">单相桥式整流电路与电流路径</text>
+<line x1="266" y1="42" x2="266" y2="444" stroke="#ddd" stroke-width="1"/>
+<line x1="533" y1="42" x2="533" y2="444" stroke="#ddd" stroke-width="1"/>
+<text x="133" y="56" text-anchor="middle" font-size="15" font-weight="bold" fill="#222">（a）基本电路</text>
+<text x="400" y="56" text-anchor="middle" font-size="15" font-weight="bold" fill="#1f6feb">（b）正半周 u_2 &gt; 0</text>
+<text x="667" y="56" text-anchor="middle" font-size="15" font-weight="bold" fill="#d1242f">（c）负半周 u_2 &lt; 0</text>
+<circle cx="34" cy="175" r="16" fill="#fff" stroke="#222" stroke-width="2"/>
+<path d="M 25,175 q 4.5,-9 9,0 q 4.5,9 9,0" fill="none" stroke="#222" stroke-width="1.8"/>
+<text x="34" y="96" text-anchor="middle" font-size="15" fill="#222">u_2</text>
+<polyline points="34,159 34,140 72,140 72,175 100,175" fill="none" stroke="#222" stroke-width="2"/>
+<polyline points="34,191 34,280 194,280 194,257" fill="none" stroke="#222" stroke-width="2"/>
+<path d="M 194,257 A 7,7 0 0 1 194,243" fill="none" stroke="#222" stroke-width="2"/>
+<polyline points="194,243 194,175 168,175" fill="none" stroke="#222" stroke-width="2"/>
+<line x1="100" y1="100" x2="100" y2="118" stroke="#222" stroke-width="2"/>
+<line x1="100" y1="118" x2="100" y2="130" stroke="#222" stroke-width="2"/>
+<line x1="89" y1="130" x2="111" y2="130" stroke="#222" stroke-width="2.5"/>
+<polygon points="90,148 110,148 100,130" fill="#fff" stroke="#222" stroke-width="2"/>
+<line x1="100" y1="148" x2="100" y2="162" stroke="#222" stroke-width="2"/>
+<line x1="100" y1="162" x2="100" y2="175" stroke="#222" stroke-width="2"/>
+<line x1="100" y1="175" x2="100" y2="190" stroke="#222" stroke-width="2"/>
+<line x1="100" y1="190" x2="100" y2="202" stroke="#222" stroke-width="2"/>
+<line x1="89" y1="202" x2="111" y2="202" stroke="#222" stroke-width="2.5"/>
+<polygon points="90,220 110,220 100,202" fill="#fff" stroke="#222" stroke-width="2"/>
+<line x1="100" y1="220" x2="100" y2="234" stroke="#222" stroke-width="2"/>
+<line x1="100" y1="234" x2="100" y2="250" stroke="#222" stroke-width="2"/>
+<line x1="168" y1="100" x2="168" y2="118" stroke="#222" stroke-width="2"/>
+<line x1="168" y1="118" x2="168" y2="130" stroke="#222" stroke-width="2"/>
+<line x1="157" y1="130" x2="179" y2="130" stroke="#222" stroke-width="2.5"/>
+<polygon points="158,148 178,148 168,130" fill="#fff" stroke="#222" stroke-width="2"/>
+<line x1="168" y1="148" x2="168" y2="162" stroke="#222" stroke-width="2"/>
+<line x1="168" y1="162" x2="168" y2="175" stroke="#222" stroke-width="2"/>
+<line x1="168" y1="175" x2="168" y2="190" stroke="#222" stroke-width="2"/>
+<line x1="168" y1="190" x2="168" y2="202" stroke="#222" stroke-width="2"/>
+<line x1="157" y1="202" x2="179" y2="202" stroke="#222" stroke-width="2.5"/>
+<polygon points="158,220 178,220 168,202" fill="#fff" stroke="#222" stroke-width="2"/>
+<line x1="168" y1="220" x2="168" y2="234" stroke="#222" stroke-width="2"/>
+<line x1="168" y1="234" x2="168" y2="250" stroke="#222" stroke-width="2"/>
+<line x1="100" y1="100" x2="222" y2="100" stroke="#222" stroke-width="2"/>
+<line x1="100" y1="250" x2="222" y2="250" stroke="#222" stroke-width="2"/>
+<line x1="222" y1="100" x2="222" y2="150" stroke="#222" stroke-width="2"/>
+<rect x="213" y="150" width="18" height="50" fill="#fff" stroke="#222" stroke-width="2"/>
+<line x1="222" y1="200" x2="222" y2="250" stroke="#222" stroke-width="2"/>
+<text x="236" y="180" font-size="15" fill="#222">R</text>
+<text x="188" y="92" font-size="14" fill="#222">u_d</text>
+<text x="235" y="112" font-size="14" fill="#222">+</text>
+<text x="235" y="246" font-size="14" fill="#222">−</text>
+<circle cx="100" cy="100" r="3" fill="#222"/>
+<circle cx="168" cy="100" r="3" fill="#222"/>
+<circle cx="100" cy="250" r="3" fill="#222"/>
+<circle cx="168" cy="250" r="3" fill="#222"/>
+<circle cx="100" cy="175" r="3" fill="#222"/>
+<circle cx="168" cy="175" r="3" fill="#222"/>
+<text x="115" y="146" font-size="14" fill="#222">D_1</text>
+<text x="115" y="218" font-size="14" fill="#222">D_4</text>
+<text x="183" y="146" font-size="14" fill="#222">D_2</text>
+<text x="183" y="218" font-size="14" fill="#222">D_3</text>
+<circle cx="301" cy="175" r="16" fill="#fff" stroke="#222" stroke-width="2"/>
+<path d="M 292,175 q 4.5,-9 9,0 q 4.5,9 9,0" fill="none" stroke="#222" stroke-width="1.8"/>
+<text x="301" y="96" text-anchor="middle" font-size="15" fill="#222">u_2</text>
+<polyline points="301,159 301,140 339,140 339,175 367,175" fill="none" stroke="#1f6feb" stroke-width="2"/>
+<polyline points="301,191 301,280 461,280 461,257" fill="none" stroke="#1f6feb" stroke-width="2"/>
+<path d="M 461,257 A 7,7 0 0 1 461,243" fill="none" stroke="#1f6feb" stroke-width="2"/>
+<polyline points="461,243 461,175 435,175" fill="none" stroke="#1f6feb" stroke-width="2"/>
+<text x="275" y="161" font-size="15" fill="#1f6feb">+</text>
+<text x="277" y="203" font-size="15" fill="#1f6feb">−</text>
+<line x1="367" y1="100" x2="367" y2="118" stroke="#1f6feb" stroke-width="2"/>
+<line x1="367" y1="118" x2="367" y2="130" stroke="#1f6feb" stroke-width="2"/>
+<line x1="356" y1="130" x2="378" y2="130" stroke="#1f6feb" stroke-width="2.5"/>
+<polygon points="357,148 377,148 367,130" fill="#dbeafe" stroke="#1f6feb" stroke-width="2"/>
+<line x1="367" y1="148" x2="367" y2="162" stroke="#1f6feb" stroke-width="2"/>
+<line x1="367" y1="162" x2="367" y2="175" stroke="#1f6feb" stroke-width="2"/>
+<line x1="367" y1="175" x2="367" y2="190" stroke="#b5b5b5" stroke-width="2"/>
+<line x1="367" y1="190" x2="367" y2="202" stroke="#b5b5b5" stroke-width="2"/>
+<line x1="356" y1="202" x2="378" y2="202" stroke="#b5b5b5" stroke-width="2.5"/>
+<polygon points="357,220 377,220 367,202" fill="#fff" stroke="#b5b5b5" stroke-width="2"/>
+<line x1="367" y1="220" x2="367" y2="234" stroke="#b5b5b5" stroke-width="2"/>
+<line x1="367" y1="234" x2="367" y2="250" stroke="#b5b5b5" stroke-width="2"/>
+<line x1="435" y1="100" x2="435" y2="118" stroke="#b5b5b5" stroke-width="2"/>
+<line x1="435" y1="118" x2="435" y2="130" stroke="#b5b5b5" stroke-width="2"/>
+<line x1="424" y1="130" x2="446" y2="130" stroke="#b5b5b5" stroke-width="2.5"/>
+<polygon points="425,148 445,148 435,130" fill="#fff" stroke="#b5b5b5" stroke-width="2"/>
+<line x1="435" y1="148" x2="435" y2="162" stroke="#b5b5b5" stroke-width="2"/>
+<line x1="435" y1="162" x2="435" y2="175" stroke="#b5b5b5" stroke-width="2"/>
+<line x1="435" y1="175" x2="435" y2="190" stroke="#1f6feb" stroke-width="2"/>
+<line x1="435" y1="190" x2="435" y2="202" stroke="#1f6feb" stroke-width="2"/>
+<line x1="424" y1="202" x2="446" y2="202" stroke="#1f6feb" stroke-width="2.5"/>
+<polygon points="425,220 445,220 435,202" fill="#dbeafe" stroke="#1f6feb" stroke-width="2"/>
+<line x1="435" y1="220" x2="435" y2="234" stroke="#1f6feb" stroke-width="2"/>
+<line x1="435" y1="234" x2="435" y2="250" stroke="#1f6feb" stroke-width="2"/>
+<line x1="367" y1="100" x2="489" y2="100" stroke="#1f6feb" stroke-width="2"/>
+<line x1="367" y1="250" x2="489" y2="250" stroke="#1f6feb" stroke-width="2"/>
+<line x1="489" y1="100" x2="489" y2="150" stroke="#1f6feb" stroke-width="2"/>
+<rect x="480" y="150" width="18" height="50" fill="#fff" stroke="#1f6feb" stroke-width="2"/>
+<line x1="489" y1="200" x2="489" y2="250" stroke="#1f6feb" stroke-width="2"/>
+<text x="503" y="180" font-size="15" fill="#222">R</text>
+<text x="455" y="92" font-size="14" fill="#222">u_d</text>
+<text x="502" y="112" font-size="14" fill="#222">+</text>
+<text x="502" y="246" font-size="14" fill="#222">−</text>
+<circle cx="367" cy="100" r="3" fill="#222"/>
+<circle cx="435" cy="100" r="3" fill="#222"/>
+<circle cx="367" cy="250" r="3" fill="#222"/>
+<circle cx="435" cy="250" r="3" fill="#222"/>
+<circle cx="367" cy="175" r="3" fill="#222"/>
+<circle cx="435" cy="175" r="3" fill="#222"/>
+<text x="382" y="146" font-size="14" fill="#1f6feb">D_1</text>
+<text x="382" y="218" font-size="14" fill="#b5b5b5">D_4</text>
+<text x="450" y="146" font-size="14" fill="#b5b5b5">D_2</text>
+<text x="450" y="218" font-size="14" fill="#1f6feb">D_3</text>
+<polygon points="301,146 296.5,153 305.5,153" fill="#1f6feb"/>
+<polygon points="339,160 334.5,153 343.5,153" fill="#1f6feb"/>
+<polygon points="367,110 362.5,117 371.5,117" fill="#1f6feb"/>
+<polygon points="467,100 460,95.5 460,104.5" fill="#1f6feb"/>
+<polygon points="489,226 484.5,219 493.5,219" fill="#1f6feb"/>
+<polygon points="471,250 478,245.5 478,254.5" fill="#1f6feb"/>
+<polygon points="435,242 430.5,249 439.5,249" fill="#1f6feb"/>
+<polygon points="451,175 444,170.5 444,179.5" fill="#1f6feb"/>
+<polygon points="461,232 456.5,225 465.5,225" fill="#1f6feb"/>
+<polygon points="349,280 356,275.5 356,284.5" fill="#1f6feb"/>
+<polygon points="301,209 296.5,216 305.5,216" fill="#1f6feb"/>
+<circle cx="568" cy="175" r="16" fill="#fff" stroke="#222" stroke-width="2"/>
+<path d="M 559,175 q 4.5,-9 9,0 q 4.5,9 9,0" fill="none" stroke="#222" stroke-width="1.8"/>
+<text x="568" y="96" text-anchor="middle" font-size="15" fill="#222">u_2</text>
+<polyline points="568,159 568,140 606,140 606,175 634,175" fill="none" stroke="#d1242f" stroke-width="2"/>
+<polyline points="568,191 568,280 728,280 728,257" fill="none" stroke="#d1242f" stroke-width="2"/>
+<path d="M 728,257 A 7,7 0 0 1 728,243" fill="none" stroke="#d1242f" stroke-width="2"/>
+<polyline points="728,243 728,175 702,175" fill="none" stroke="#d1242f" stroke-width="2"/>
+<text x="544" y="161" font-size="15" fill="#d1242f">−</text>
+<text x="542" y="203" font-size="15" fill="#d1242f">+</text>
+<line x1="634" y1="100" x2="634" y2="118" stroke="#b5b5b5" stroke-width="2"/>
+<line x1="634" y1="118" x2="634" y2="130" stroke="#b5b5b5" stroke-width="2"/>
+<line x1="623" y1="130" x2="645" y2="130" stroke="#b5b5b5" stroke-width="2.5"/>
+<polygon points="624,148 644,148 634,130" fill="#fff" stroke="#b5b5b5" stroke-width="2"/>
+<line x1="634" y1="148" x2="634" y2="162" stroke="#b5b5b5" stroke-width="2"/>
+<line x1="634" y1="162" x2="634" y2="175" stroke="#b5b5b5" stroke-width="2"/>
+<line x1="634" y1="175" x2="634" y2="190" stroke="#d1242f" stroke-width="2"/>
+<line x1="634" y1="190" x2="634" y2="202" stroke="#d1242f" stroke-width="2"/>
+<line x1="623" y1="202" x2="645" y2="202" stroke="#d1242f" stroke-width="2.5"/>
+<polygon points="624,220 644,220 634,202" fill="#fbdcdf" stroke="#d1242f" stroke-width="2"/>
+<line x1="634" y1="220" x2="634" y2="234" stroke="#d1242f" stroke-width="2"/>
+<line x1="634" y1="234" x2="634" y2="250" stroke="#d1242f" stroke-width="2"/>
+<line x1="702" y1="100" x2="702" y2="118" stroke="#d1242f" stroke-width="2"/>
+<line x1="702" y1="118" x2="702" y2="130" stroke="#d1242f" stroke-width="2"/>
+<line x1="691" y1="130" x2="713" y2="130" stroke="#d1242f" stroke-width="2.5"/>
+<polygon points="692,148 712,148 702,130" fill="#fbdcdf" stroke="#d1242f" stroke-width="2"/>
+<line x1="702" y1="148" x2="702" y2="162" stroke="#d1242f" stroke-width="2"/>
+<line x1="702" y1="162" x2="702" y2="175" stroke="#d1242f" stroke-width="2"/>
+<line x1="702" y1="175" x2="702" y2="190" stroke="#b5b5b5" stroke-width="2"/>
+<line x1="702" y1="190" x2="702" y2="202" stroke="#b5b5b5" stroke-width="2"/>
+<line x1="691" y1="202" x2="713" y2="202" stroke="#b5b5b5" stroke-width="2.5"/>
+<polygon points="692,220 712,220 702,202" fill="#fff" stroke="#b5b5b5" stroke-width="2"/>
+<line x1="702" y1="220" x2="702" y2="234" stroke="#b5b5b5" stroke-width="2"/>
+<line x1="702" y1="234" x2="702" y2="250" stroke="#b5b5b5" stroke-width="2"/>
+<line x1="634" y1="100" x2="756" y2="100" stroke="#d1242f" stroke-width="2"/>
+<line x1="634" y1="250" x2="756" y2="250" stroke="#d1242f" stroke-width="2"/>
+<line x1="756" y1="100" x2="756" y2="150" stroke="#d1242f" stroke-width="2"/>
+<rect x="747" y="150" width="18" height="50" fill="#fff" stroke="#d1242f" stroke-width="2"/>
+<line x1="756" y1="200" x2="756" y2="250" stroke="#d1242f" stroke-width="2"/>
+<text x="770" y="180" font-size="15" fill="#222">R</text>
+<text x="722" y="92" font-size="14" fill="#222">u_d</text>
+<text x="769" y="112" font-size="14" fill="#222">+</text>
+<text x="769" y="246" font-size="14" fill="#222">−</text>
+<circle cx="634" cy="100" r="3" fill="#222"/>
+<circle cx="702" cy="100" r="3" fill="#222"/>
+<circle cx="634" cy="250" r="3" fill="#222"/>
+<circle cx="702" cy="250" r="3" fill="#222"/>
+<circle cx="634" cy="175" r="3" fill="#222"/>
+<circle cx="702" cy="175" r="3" fill="#222"/>
+<text x="649" y="146" font-size="14" fill="#b5b5b5">D_1</text>
+<text x="649" y="218" font-size="14" fill="#d1242f">D_4</text>
+<text x="717" y="146" font-size="14" fill="#d1242f">D_2</text>
+<text x="717" y="218" font-size="14" fill="#b5b5b5">D_3</text>
+<polygon points="568,209 563.5,202 572.5,202" fill="#d1242f"/>
+<polygon points="618,280 611,275.5 611,284.5" fill="#d1242f"/>
+<polygon points="728,268 723.5,275 732.5,275" fill="#d1242f"/>
+<polygon points="718,175 725,170.5 725,179.5" fill="#d1242f"/>
+<polygon points="702,110 697.5,117 706.5,117" fill="#d1242f"/>
+<polygon points="736,100 729,95.5 729,104.5" fill="#d1242f"/>
+<polygon points="756,226 751.5,219 760.5,219" fill="#d1242f"/>
+<polygon points="660,250 667,245.5 667,254.5" fill="#d1242f"/>
+<polygon points="634,242 629.5,249 638.5,249" fill="#d1242f"/>
+<polygon points="606,160 601.5,167 610.5,167" fill="#d1242f"/>
+<polygon points="598,140 605,135.5 605,144.5" fill="#d1242f"/>
+<polygon points="568,150 563.5,143 572.5,143" fill="#d1242f"/>
+<text x="133" y="316" text-anchor="middle" font-size="13.5" fill="#222">四个二极管 D_1～D_4 组成桥</text>
+<text x="133" y="338" text-anchor="middle" font-size="13.5" fill="#222">交流侧 u_2 接两桥臂中点</text>
+<text x="133" y="360" text-anchor="middle" font-size="13.5" fill="#222">直流侧 u_d 接负载 R</text>
+<text x="133" y="382" text-anchor="middle" font-size="13.5" fill="#222">对角的两管成对导通</text>
+<text x="400" y="316" text-anchor="middle" font-size="13.5" fill="#222">D_1、D_3 导通，D_2、D_4 截止</text>
+<text x="400" y="338" text-anchor="middle" font-size="13.5" fill="#222">电流经 D_1 → R → D_3 回到电源</text>
+<text x="400" y="360" text-anchor="middle" font-size="13.5" fill="#222">负载电流自上而下流过 R</text>
+<text x="400" y="382" text-anchor="middle" font-size="13.5" fill="#222">u_d = u_2</text>
+<text x="667" y="316" text-anchor="middle" font-size="13.5" fill="#222">D_2、D_4 导通，D_1、D_3 截止</text>
+<text x="667" y="338" text-anchor="middle" font-size="13.5" fill="#222">电流经 D_2 → R → D_4 回到电源</text>
+<text x="667" y="360" text-anchor="middle" font-size="13.5" fill="#222">负载电流仍自上而下流过 R</text>
+<text x="667" y="382" text-anchor="middle" font-size="13.5" fill="#222">u_d = −u_2</text>
+<text x="400" y="414" text-anchor="middle" font-size="13.5" fill="#222">输出为脉动直流：u_d = |u_2|，平均值 U_d = 0.9 U_2（U_2 为 u_2 有效值，电阻负载）</text>
+<text x="790" y="444" text-anchor="end" font-size="11" fill="#888">ee-teaching-figures · 自绘 · MIT，可用于教学</text>
+</svg>
