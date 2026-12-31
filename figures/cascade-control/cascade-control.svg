@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 540" width="1000" height="540">
+  <title>双闭环调速系统框图（电流内环 + 转速外环）</title>
+  <defs>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#222"/>
+    </marker>
+    <marker id="arb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#1f6feb"/>
+    </marker>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#d1242f"/>
+    </marker>
+  </defs>
+  <rect width="1000" height="540" fill="#fff"/>
+  <g font-family="sans-serif, 'Noto Sans CJK SC', 'Microsoft YaHei'" fill="#222">
+    <text x="480" y="34" font-size="22" text-anchor="middle" font-weight="bold">双闭环调速系统框图（电流内环 + 转速外环）</text>
+
+    <!-- loop frames -->
+    <rect x="78" y="78" width="890" height="372" rx="8" fill="none" stroke="#1f6feb" stroke-width="1.5" stroke-dasharray="7 5"/>
+    <text x="114" y="98" font-size="14" fill="#1f6feb">转速外环</text>
+    <rect x="322" y="112" width="600" height="214" rx="8" fill="none" stroke="#d1242f" stroke-width="1.5" stroke-dasharray="7 5"/>
+    <text x="380" y="132" font-size="14" fill="#d1242f">电流内环</text>
+
+    <!-- speed reference -->
+    <text x="16" y="182" font-size="16">U<tspan baseline-shift="sub" font-size="11">n</tspan><tspan baseline-shift="super" font-size="11">*</tspan></text>
+    <text x="16" y="206" font-size="12" fill="#555">转速给定</text>
+    <line x1="62" y1="188" x2="110" y2="188" stroke="#222" stroke-width="2" marker-end="url(#ar)"/>
+
+    <!-- speed comparator -->
+    <circle cx="130" cy="188" r="18" fill="#fff" stroke="#222" stroke-width="2"/>
+    <line x1="117" y1="175" x2="143" y2="201" stroke="#222" stroke-width="2"/>
+    <line x1="143" y1="175" x2="117" y2="201" stroke="#222" stroke-width="2"/>
+    <text x="104" y="176" font-size="16">+</text>
+    <text x="138" y="228" font-size="20" fill="#1f6feb" font-weight="bold">−</text>
+
+    <line x1="148" y1="188" x2="190" y2="188" stroke="#222" stroke-width="2" marker-end="url(#ar)"/>
+
+    <!-- ASR -->
+    <rect x="192" y="157" width="118" height="62" fill="#fff" stroke="#222" stroke-width="2"/>
+    <text x="251" y="182" font-size="15" text-anchor="middle">转速调节器</text>
+    <text x="251" y="204" font-size="16" text-anchor="middle">ASR</text>
+
+    <line x1="310" y1="188" x2="376" y2="188" stroke="#222" stroke-width="2" marker-end="url(#ar)"/>
+    <text x="343" y="178" font-size="15" text-anchor="middle">U<tspan baseline-shift="sub" font-size="11">i</tspan><tspan baseline-shift="super" font-size="11">*</tspan></text>
+    <text x="343" y="214" font-size="12" text-anchor="middle" fill="#555">电流给定</text>
+
+    <!-- current comparator -->
+    <circle cx="396" cy="188" r="18" fill="#fff" stroke="#222" stroke-width="2"/>
+    <line x1="383" y1="175" x2="409" y2="201" stroke="#222" stroke-width="2"/>
+    <line x1="409" y1="175" x2="383" y2="201" stroke="#222" stroke-width="2"/>
+    <text x="370" y="176" font-size="16">+</text>
+    <text x="404" y="228" font-size="20" fill="#d1242f" font-weight="bold">−</text>
+
+    <line x1="414" y1="188" x2="456" y2="188" stroke="#222" stroke-width="2" marker-end="url(#ar)"/>
+
+    <!-- ACR -->
+    <rect x="458" y="157" width="118" height="62" fill="#fff" stroke="#222" stroke-width="2"/>
+    <text x="517" y="182" font-size="15" text-anchor="middle">电流调节器</text>
+    <text x="517" y="204" font-size="16" text-anchor="middle">ACR</text>
+
+    <line x1="576" y1="188" x2="628" y2="188" stroke="#222" stroke-width="2" marker-end="url(#ar)"/>
+    <text x="602" y="178" font-size="15" text-anchor="middle">U<tspan baseline-shift="sub" font-size="11">c</tspan></text>
+    <text x="602" y="214" font-size="12" text-anchor="middle" fill="#555">控制电压</text>
+
+    <!-- converter -->
+    <rect x="630" y="157" width="132" height="62" fill="#fff" stroke="#222" stroke-width="2"/>
+    <text x="696" y="182" font-size="15" text-anchor="middle">触发与变换</text>
+    <text x="696" y="204" font-size="15" text-anchor="middle">装置</text>
+
+    <line x1="762" y1="188" x2="808" y2="188" stroke="#222" stroke-width="2" marker-end="url(#ar)"/>
+    <circle cx="786" cy="188" r="4" fill="#222"/>
+    <text x="785" y="178" font-size="14" text-anchor="middle">U<tspan baseline-shift="sub" font-size="10">d0</tspan></text>
+    <text x="800" y="236" font-size="13">I<tspan baseline-shift="sub" font-size="10">d</tspan></text>
+
+    <!-- motor -->
+    <rect x="810" y="157" width="100" height="62" fill="#fff" stroke="#222" stroke-width="2"/>
+    <text x="860" y="182" font-size="15" text-anchor="middle">直流</text>
+    <text x="860" y="204" font-size="15" text-anchor="middle">电动机</text>
+
+    <line x1="910" y1="188" x2="968" y2="188" stroke="#222" stroke-width="2" marker-end="url(#ar)"/>
+    <circle cx="936" cy="188" r="4" fill="#222"/>
+    <text x="974" y="194" font-size="16">n</text>
+    <text x="948" y="168" font-size="12" fill="#555">转速</text>
+
+    <!-- load torque -->
+    <line x1="860" y1="100" x2="860" y2="155" stroke="#222" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#ar)"/>
+    <text x="812" y="128" font-size="15">T<tspan baseline-shift="sub" font-size="11">L</tspan></text>
+    <text x="786" y="146" font-size="12" fill="#555">负载转矩</text>
+
+    <!-- current feedback (inner, red) -->
+    <polyline points="786,188 786,294 732,294" fill="none" stroke="#d1242f" stroke-width="2" marker-end="url(#arr)"/>
+    <rect x="642" y="270" width="90" height="48" fill="#fff" stroke="#d1242f" stroke-width="2"/>
+    <text x="687" y="290" font-size="14" text-anchor="middle" fill="#d1242f">电流检测</text>
+    <text x="687" y="310" font-size="15" text-anchor="middle" fill="#d1242f">β</text>
+    <polyline points="642,294 396,294 396,208" fill="none" stroke="#d1242f" stroke-width="2" marker-end="url(#arr)"/>
+    <text x="500" y="286" font-size="15" fill="#d1242f">U<tspan baseline-shift="sub" font-size="11">i</tspan></text>
+    <text x="530" y="312" font-size="12" fill="#d1242f">电流反馈</text>
+
+    <!-- speed feedback (outer, blue) -->
+    <polyline points="936,188 936,402 732,402" fill="none" stroke="#1f6feb" stroke-width="2" marker-end="url(#arb)"/>
+    <rect x="642" y="378" width="90" height="48" fill="#fff" stroke="#1f6feb" stroke-width="2"/>
+    <text x="687" y="398" font-size="14" text-anchor="middle" fill="#1f6feb">转速检测</text>
+    <text x="687" y="418" font-size="15" text-anchor="middle" fill="#1f6feb">α</text>
+    <polyline points="642,402 130,402 130,208" fill="none" stroke="#1f6feb" stroke-width="2" marker-end="url(#arb)"/>
+    <text x="360" y="394" font-size="15" fill="#1f6feb">U<tspan baseline-shift="sub" font-size="11">n</tspan></text>
+    <text x="390" y="422" font-size="12" fill="#1f6feb">转速反馈</text>
+
+    <!-- notes -->
+    <text x="480" y="478" font-size="14" text-anchor="middle">ASR 输出限幅对应最大电流 I<tspan baseline-shift="sub" font-size="10">dm</tspan>；ACR 输出限幅对应最大控制电压，从而限制整流输出</text>
+    <text x="480" y="502" font-size="14" text-anchor="middle">电流内环改造电枢电流的动态；转速外环保证转速跟随给定，并在 ASR 饱和时以最大电流加速</text>
+    <text x="480" y="526" font-size="12" text-anchor="middle" fill="#555">本图自绘 · ee-teaching-figures · 可用于教学，注明出处</text>
+  </g>
+</svg>

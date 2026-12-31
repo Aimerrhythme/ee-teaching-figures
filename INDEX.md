@@ -13,3 +13,4 @@
 | 2026-12-10 | `buck-topology` | Buck 变换器拓扑与两种开关状态（CCM） | [figures/buck-topology/buck-topology.svg](figures/buck-topology/buck-topology.svg) |
 | 2026-12-17 | `boost-topology` | Boost 变换器拓扑与两种开关状态（CCM） | [figures/boost-topology/boost-topology.svg](figures/boost-topology/boost-topology.svg) |
 | 2026-12-24 | `bridge-rectifier` | 单相桥式整流电路与电流路径 | [figures/bridge-rectifier/bridge-rectifier.svg](figures/bridge-rectifier/bridge-rectifier.svg) |
+| 2026-12-31 | `cascade-control` | 双闭环调速系统框图（电流内环 + 转速外环） | [figures/cascade-control/cascade-control.svg](figures/cascade-control/cascade-control.svg) |

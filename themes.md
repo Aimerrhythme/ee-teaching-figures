@@ -14,5 +14,5 @@
 | 8 | `buck-topology` | Buck 拓扑与开关状态 | done | 两状态 |
 | 9 | `boost-topology` | Boost 拓扑与开关状态 | done |  |
 | 10 | `bridge-rectifier` | 单相桥式整流电流路径 | done |  |
-| 11 | `cascade-control` | 双闭环（电流内环 + 转速外环）框图 | todo |  |
+| 11 | `cascade-control` | 双闭环（电流内环 + 转速外环）框图 | done |  |
 | 12 | `power-system-overview` | 发-输-变-配-用 总览图 | todo |  |
