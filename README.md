@@ -1,5 +1,11 @@
 # ee-teaching-figures · 电气教学插图与板书矢量库
 
+## English quick start
+
+[Browse editable diagrams](INDEX.md) for lecture slides. Start with the [bridge rectifier](figures/bridge-rectifier/), follow the [rectifier case](https://github.com/Aimerrhythme/ee-sim-case-cards/tree/main/cases/single-phase-rectifier), then [explore a sampled current in Colab](https://colab.research.google.com/github/Aimerrhythme/ee-lab-toolkit/blob/main/notebooks/01-harmonics.ipynb). The waveform exercise uses an independent synthetic signal.
+
+## 中文使用说明
+
 自绘的电气教学示意图（变压器、馈线、控制框图、PWM 载波…），以 **SVG 为主**、PDF 为辅，可直接放进课件、讲义、板书投影。
 
 ## 使用说明

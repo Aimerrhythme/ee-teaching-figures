@@ -14,3 +14,7 @@
 
 ## 教学使用提示
 本图自绘，可用于教学，注明出处。
+
+## 配套实验
+
+从[调制波与载波工具](https://github.com/Aimerrhythme/ee-lab-toolkit/tree/main/tools/pwm-waveform)观察占空比变化，再对照[并网电流控制案例](https://github.com/Aimerrhythme/ee-sim-case-cards/tree/main/cases/grid-tie-inverter-pr)中的开关模型与平均模型。

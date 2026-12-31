@@ -17,3 +17,7 @@
 
 ## 4. 教学使用提示
 本图自绘，可用于教学，注明出处。
+
+## 配套实验
+
+用本图指出两个半周的电流路径，再到[单相整流仿真](https://github.com/Aimerrhythme/ee-sim-case-cards/tree/main/cases/single-phase-rectifier)查看输出波形。若要引入谐波分析，可另用[合成波形实验](https://colab.research.google.com/github/Aimerrhythme/ee-lab-toolkit/blob/main/notebooks/01-harmonics.ipynb)演示频谱读取。
